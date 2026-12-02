@@ -77,8 +77,17 @@ breach operator.
   it's actively maintained and tags entries by command type (Execute / Download / etc.),
   which maps directly to the categories above.
 
+## Scripts in this folder
+
+- `Find-LOLBAS.ps1` — checks which of the binaries above exist and are on
+  `PATH` on the current host, before picking a technique.
+- `Get-DefenseStatus.ps1` — quick check of Defender/AV status and whether
+  Script Block Logging is enabled, so you know roughly what's watching.
+
 ## See also
 
 - `../ActiveDirectory/` — AD-specific scripts (this file's `dsquery`/`ldifde`/`dnscmd`
   rows complement those)
+- `../Linux/` — the Linux-side equivalent of this folder (local enum/privesc checks)
 - `../Windows/` — compiled helper tools (PsExec companions, packet capture, YARA)
+  plus local enum/privesc-check scripts
